@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><strong>My Account</strong><button class="outline" id="logout">Log out</button></header>
+<main class="box wide">
+  <h1 id="hello"></h1>
+  <p class="sub">Your account is open.</p>
+  <dl>
+    <div><dt>Full name</dt><dd id="name"></dd></div>
+    <div><dt>Email</dt><dd id="email"></dd></div>
+    <div><dt>Face verification</dt><dd class="ok">Verified</dd></div>
+    <div><dt>Registered on</dt><dd id="date"></dd></div>
+  </dl>
+  <button id="enable" hidden>Turn on Face ID / screen lock login</button>
+  <p class="sub" id="note" role="status"></p>
+</main>
+<script src="common.js"></script>
+<script src="passkey.js"></script>
+<script src="dashboard.js"></script>
+</body>
+</html>

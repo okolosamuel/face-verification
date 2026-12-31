@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Face verification</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="box">
+  <p class="step" id="step"></p>
+  <h1>Face verification</h1>
+  <p class="sub">Use good light and remove caps or glasses.</p>
+  <div class="scanner" id="camera">
+    <svg id="ring" viewBox="0 0 300 300" aria-hidden="true"></svg>
+    <div class="lens"><video id="video" autoplay muted playsinline></video></div>
+    <svg class="check" viewBox="0 0 100 100" aria-hidden="true"><path d="M28 52l15 15 30-33"/></svg>
+  </div>
+  <p class="status" id="status" role="status" aria-live="polite">Loading, please wait</p>
+  <button id="start" disabled>Start verification</button>
+  <p class="foot"><a href="#" id="cancel">Cancel</a></p>
+</main>
+<script src="common.js"></script>
+<script src="lib/face-api.js"></script>
+<script src="lib/models.js"></script>
+<script src="verify.js"></script>
+</body>
+</html>
